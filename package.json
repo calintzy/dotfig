@@ -1,0 +1,51 @@
+{
+  "name": "dotfig",
+  "version": "0.1.0",
+  "description": "One config to rule them all — generate ESLint, Prettier, TypeScript, EditorConfig from a single dotfig.yml",
+  "type": "module",
+  "bin": {
+    "dotfig": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "dotfig",
+    "config",
+    "eslint",
+    "prettier",
+    "typescript",
+    "editorconfig",
+    "gitignore",
+    "developer-tools",
+    "cli"
+  ],
+  "author": "promptnroll",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "yaml": "^2.7.0",
+    "zod": "^3.24.2",
+    "@inquirer/prompts": "^7.3.2"
+  },
+  "devDependencies": {
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5",
+    "@types/node": "^22.13.4"
+  }
+}
